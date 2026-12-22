@@ -5,164 +5,172 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Felsenhaus — Private Spa im Wiesenttal, stundenweise buchen</title>
   <meta name="description" content="Ein Haus mit Pool, Sauna und Kamin. Stundenweise oder über Nacht, immer nur eine Gruppe. Freie Termine online buchen." />
-  <meta name="theme-color" content="#0a0a09" />
+  <meta name="theme-color" content="#d9dee0" />
   <meta property="og:title" content="Felsenhaus — Private Spa im Wiesenttal" />
   <meta property="og:description" content="Pool, Sauna, Kamin. Stundenweise gemietet, nur für Sie. Freie Termine online." />
   <meta property="og:image" content="https://shainykowfo.github.io/felsenhaus/img/og.jpg" />
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="de_DE" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="/felsenhaus/favicon.svg" type="image/svg+xml" />
-  
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Felsenhaus (Konzeptprojekt)","description":"Fiktives Private Spa, Demo für Online-Buchung"}</script>
-  <link rel="preload" as="font" type="font/woff2" href="/felsenhaus/fonts/martian-mono-latin.woff2" crossorigin />
-  <link rel="preload" as="font" type="font/woff2" href="/felsenhaus/fonts/instrument-serif-latin.woff2" crossorigin />
-  <link rel="preload" as="image" href="/felsenhaus/film/poster.webp" />
-  <script type="module" crossorigin src="/felsenhaus/assets/main-vJdNeM5Z.js"></script>
-  <link rel="modulepreload" crossorigin href="/felsenhaus/assets/engine-trt-0OLH.js">
-  <link rel="stylesheet" crossorigin href="/felsenhaus/assets/main-CHYv0ybQ.css">
+  <link rel="preload" as="font" type="font/woff2" href="/felsenhaus/fonts/geologica-latin.woff2" crossorigin />
+  <link rel="alternate" hreflang="de" href="https://shainykowfo.github.io/felsenhaus/?lang=de" />
+  <link rel="alternate" hreflang="en" href="https://shainykowfo.github.io/felsenhaus/?lang=en" />
+  <link rel="alternate" hreflang="ru" href="https://shainykowfo.github.io/felsenhaus/?lang=ru" />
+  <link rel="alternate" hreflang="x-default" href="https://shainykowfo.github.io/felsenhaus/" />
+  <script type="module" crossorigin src="/felsenhaus/assets/main-CO9RAYN3.js"></script>
+  <link rel="modulepreload" crossorigin href="/felsenhaus/assets/engine-DgH9VlU8.js">
+  <link rel="stylesheet" crossorigin href="/felsenhaus/assets/main-BbOM7Ksq.css">
 </head>
 <body>
-  <a class="skip" href="#buchen">Direkt zur Buchung</a>
+  <a class="skip" href="#buchen" data-i="skip">Direkt zur Buchung</a>
 
-  <div class="loader" aria-hidden="true">
-    <p class="loader__l">Felsenhaus · Wiesenttal</p>
-    <p class="loader__n">F</p>
-    <p class="loader__tc">Konzeptprojekt</p>
+  <div class="model" aria-hidden="true"><canvas class="model__canvas"></canvas></div>
+  <div class="pins" aria-hidden="true">
+    <span class="pin" data-pin="pool" data-i="pin.pool">Pool, 30 Grad</span>
+    <span class="pin" data-pin="fire" data-i="pin.fire">Kamin</span>
+    <span class="pin" data-pin="table" data-i="pin.table">Tisch für zwei</span>
+    <span class="pin" data-pin="park" data-i="pin.park">Zwei Parkplätze</span>
+    <span class="pin" data-pin="door" data-i="pin.door">Eingang mit Türcode</span>
   </div>
 
   <header class="top">
-    <a class="top__brand" href="#top">Felsenhaus<span> · Private Spa, Wiesenttal</span></a>
-    <p class="top__slate" aria-hidden="true"><span class="top__scene" data-scene>Außen · Zufahrt · Dämmerung</span><span class="top__tc" data-tc>01:00:00:00</span></p>
-    <a class="top__cta" href="#buchen">Termin buchen</a>
+    <a class="top__brand plate" href="#top">Felsenhaus</a>
+    <div class="top__end plate">
+      <nav class="top__nav" aria-label="Seite" data-ia="aria-label:nav.aria"><a href="#angebote" data-i="nav.offers">Angebote</a><a href="#anfahrt" data-i="nav.way">Anfahrt</a></nav>
+      <div class="lang" role="group" data-ia="aria-label:lang.label" aria-label="Sprache"><button type="button" data-lang="de" lang="de" aria-label="Deutsch">DE</button><button type="button" data-lang="en" lang="en" aria-label="English">EN</button><button type="button" data-lang="ru" lang="ru" aria-label="Русский">RU</button></div>
+      <a class="top__cta" href="#buchen" data-i="cta.book">Termin buchen</a>
+    </div>
   </header>
 
-  <div class="scrim" aria-hidden="true"></div>
-
-  <div class="film__stage" aria-hidden="true">
-    <canvas class="film__canvas"></canvas>
-  </div>
-
   <main id="top">
-    <section class="film" aria-label="Ein Film über das Felsenhaus">
-      <div class="title">
-        <p class="title__k">Ein Haus, das man stundenweise mietet</p>
-        <h1 class="title__h"><span>Felsen</span><span>haus</span></h1>
-        <p class="title__m">Pool, Sauna, Kamin · 45 Minuten von Nürnberg</p>
+    <section class="ride" aria-label="Rundflug durch das Felsenhaus" data-ia="aria-label:film.aria">
+      <div class="hero" data-grab>
+        <div class="hero__txt">
+          <h1 class="hero__h" data-ih="hero.h">Nehmen Sie<br>das Dach ab.</h1>
+          <p class="hero__p" data-i="hero.p">Pool, Sauna, Kamin. Ein ganzes Haus für drei Stunden, 45 Minuten von Nürnberg.</p>
+        </div>
+        <div class="free" role="group" aria-label="Nächste freie Termine" data-ia="aria-label:reel.aria">
+          <p class="free__k" data-i="reel.aria">Nächste freie Termine</p>
+          <div class="free__list" data-reel></div>
+        </div>
+        <p class="hero__konz" data-i="concept">Konzeptprojekt — fiktives Haus</p>
+        <div class="turn">
+          <button type="button" data-turn="-1" aria-label="Modell nach links drehen" data-ia="aria-label:turn.left"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg></button>
+          <p data-i="hero.hint">Ziehen dreht das Modell, Scrollen fliegt hinein</p>
+          <button type="button" data-turn="1" aria-label="Modell nach rechts drehen" data-ia="aria-label:turn.right"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7.5 4 6 6-6 6"/></svg></button>
+        </div>
       </div>
-      <div class="subs">
-        <p class="sub" data-in="0.055" data-out="0.165"><span class="sub__k">01 · Ankunft</span><span class="ln"><span>Ein Hang, ein Haus, ein Licht.</span></span></p>
-        <p class="sub" data-in="0.225" data-out="0.335"><span class="sub__k">02 · Fassade</span><span class="ln"><span>Eine Scheibe Glas. Ein Türcode. Sonst niemand.</span></span></p>
-        <p class="sub" data-in="0.455" data-out="0.565"><span class="sub__k">03 · Kamin</span><span class="ln"><span>Der Kamin brennt, bevor Sie ankommen.</span></span></p>
-        <p class="sub" data-in="0.655" data-out="0.765"><span class="sub__k">04 · Wasser</span><span class="ln"><span>Achtzehn Meter Wasser. 30&nbsp;Grad, auch im November.</span></span></p>
-        <p class="sub" data-in="0.845" data-out="0.955"><span class="sub__k">05 · Terrasse</span><span class="ln"><span>Draußen bleibt nur der Abend.</span></span></p>
+      <div class="caps">
+        <p class="cap" data-in="0.04" data-out="0.17" data-i="cap.1">Der Türcode gilt ab Ihrer Startzeit.</p>
+        <p class="cap" data-in="0.27" data-out="0.44" data-i="cap.2">Der Kamin brennt, bevor Sie ankommen.</p>
+        <p class="cap" data-in="0.66" data-out="0.84" data-i="cap.3">Das Wasser hat 30 Grad, auch wenn es schneit.</p>
+        <p class="cap" data-in="0.9" data-out="1" data-i="cap.4">Bis zum Schluss gehört alles Ihnen.</p>
       </div>
-      <p class="film__hint">Scrollen bewegt die Kamera</p>
     </section>
 
-    <section class="credits" id="angebote" aria-labelledby="offers-h">
-      <p class="credits__k">Abspann</p>
-      <h2 id="offers-h" class="credits__h">Drei Arten, das Haus zu haben.</h2>
-      <p class="credits__lede">Pro Termin ist genau eine Gruppe im Haus. Dazwischen lüften und reinigen wir eine halbe Stunde.</p>
-      <ol class="offers" data-offers></ol>
+    <section class="rooms" id="angebote" aria-labelledby="offers-h">
+      <div class="rooms__stick" data-grab>
+        <h2 id="offers-h" class="rooms__h" data-i="offers.h">Welche Räume brauchen Sie?</h2>
+        <ul class="offers" data-offers></ul>
+        <p class="rooms__lede" data-i="offers.lede">Pro Termin ist genau eine Gruppe im Haus.</p>
+      </div>
     </section>
 
-    <section class="credits credits--visit" id="anfahrt" aria-labelledby="visit-h">
-      <h2 id="visit-h" class="credits__h">45 Minuten von Nürnberg.</h2>
-      <dl class="visit">
-        <div><dt>Anfahrt</dt><dd>A73 bis Forchheim-Süd, dann 22 Kilometer ins Wiesenttal. Zwei Parkplätze am Haus, eine Wallbox.</dd></div>
-        <div><dt>Ankommen</dt><dd>Der Türcode gilt ab Ihrer Startzeit. Wer das Dinner bucht, trifft nur die Köchin, sonst niemanden.</dd></div>
-        <div><dt>Mitbringen</dt><dd>Nichts. Bademäntel, Handtücher, Tee und Wasser sind da. Eigene Getränke sind erlaubt.</dd></div>
-        <div><dt>Ruhetag</dt><dd>Montag. An allen anderen Tagen ab 10 Uhr, der letzte Termin beginnt um 20:30.</dd></div>
-      </dl>
+    <section class="way" id="anfahrt" aria-labelledby="visit-h">
+      <div class="way__card">
+        <h2 id="visit-h" class="way__h" data-i="visit.h">45 Minuten von Nürnberg.</h2>
+        <dl class="visit">
+          <div><dt data-i="visit.1t">Anfahrt</dt><dd data-i="visit.1">A73 bis Forchheim-Süd, dann 22 Kilometer ins Wiesenttal. Zwei Parkplätze am Haus, eine Wallbox.</dd></div>
+          <div><dt data-i="visit.2t">Ankommen</dt><dd data-i="visit.2">Der Türcode gilt ab Ihrer Startzeit. Wer das Dinner bucht, trifft nur die Köchin, sonst niemanden.</dd></div>
+          <div><dt data-i="visit.3t">Mitbringen</dt><dd data-i="visit.3">Nichts. Bademäntel, Handtücher, Tee und Wasser sind da. Eigene Getränke sind erlaubt.</dd></div>
+          <div><dt data-i="visit.4t">Ruhetag</dt><dd data-i="visit.4">Montag. An allen anderen Tagen ab 10 Uhr, der letzte Termin beginnt um 20:30.</dd></div>
+        </dl>
+      </div>
     </section>
 
     <footer class="foot">
-      <p class="foot__end">Ende</p>
-      <p class="foot__note">Konzeptprojekt — fiktives Haus, fiktive Adresse. Buchungen werden nur in diesem Browser gespeichert. Bewegtbild: eine durchgehende 3D-Aufnahme, eigens für dieses Konzept gerendert. Kein realer Ort, keine reale Buchung.</p>
-      <nav class="foot__links" aria-label="Weitere Seiten"><a href="admin.html">Admin-Ansicht (Demo)</a><a href="#top">Zurück zum Anfang</a></nav>
+      <p class="foot__h" data-i="foot.h">Wann kommen Sie?</p>
+      <a class="btn btn--solid foot__cta" href="#buchen" data-i="cta.book">Termin buchen</a>
+      <div class="foot__low">
+        <p class="foot__note" data-i="foot.note">Konzeptprojekt — fiktives Haus, fiktive Adresse. Buchungen werden nur in diesem Browser gespeichert. 3D-Modell und Rundflug sind eigens für dieses Konzept gerendert. Kein realer Ort, keine reale Buchung.</p>
+        <nav class="foot__links" aria-label="Weitere Seiten" data-ia="aria-label:foot.nav"><a href="admin.html" data-i="foot.admin">Admin-Ansicht (Demo)</a><a href="#top" data-i="foot.top">Zurück zum Anfang</a></nav>
+      </div>
     </footer>
   </main>
 
-  <nav class="reel" aria-label="Nächste freie Termine">
-    <i class="reel__head" aria-hidden="true"></i>
-    <p class="reel__k"><span class="reel__dot" aria-hidden="true"></span>Frei, live</p>
-    <div class="reel__list" data-reel></div>
-    <a class="reel__all" href="#buchen">Alle Termine</a>
-    <span class="reel__swipe" aria-hidden="true">Wischen →</span>
-  </nav>
-
   <div class="book" id="buchen" role="dialog" aria-modal="true" aria-labelledby="book-h" hidden>
     <div class="book__panel" data-lenis-prevent>
-      <p class="book__cut" aria-hidden="true"><span>Blick</span><span data-cut-to>Wasser</span></p>
       <div class="book__head">
-        <h2 id="book-h" tabindex="-1">Termin buchen</h2>
-        <button class="book__x" type="button" data-close aria-label="Buchung schließen">Schließen [esc]</button>
+        <h2 id="book-h" tabindex="-1" data-i="book.h">Termin buchen</h2>
+        <button class="book__x" type="button" data-close aria-label="Buchung schließen" data-ia="aria-label:book.closeAria" ><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
       </div>
-      <p class="book__intro">Echte Belegung. Was frei ist, buchen Sie jetzt verbindlich. Ohne Anruf, ohne Anzahlung.</p>
+      <p class="book__intro" data-i="book.intro">Echte Belegung. Was frei ist, buchen Sie jetzt verbindlich. Ohne Anruf, ohne Anzahlung.</p>
       <div class="book__grid">
         <form class="book__form" id="bookform" data-book novalidate>
           <fieldset class="step" data-step="offer">
-            <legend class="step__t"><span class="step__n">1</span>Was möchten Sie buchen?</legend>
+            <legend class="step__t"><span data-i="step.offer">Was möchten Sie buchen?</span></legend>
             <div class="choices" data-choices></div>
           </fieldset>
 
           <fieldset class="step" data-step="date">
-            <legend class="step__t"><span class="step__n">2</span>An welchem Tag?</legend>
+            <legend class="step__t"><span data-i="step.date">An welchem Tag?</span></legend>
             <div class="cal" data-cal></div>
           </fieldset>
 
           <fieldset class="step" data-step="time">
-            <legend class="step__t"><span class="step__n">3</span>Um wie viel Uhr?</legend>
-            <div class="slots" data-slots><p class="hint">Bitte zuerst einen Tag wählen.</p></div>
+            <legend class="step__t"><span data-i="step.time">Um wie viel Uhr?</span></legend>
+            <div class="slots" data-slots><p class="hint" data-i="slots.first">Bitte zuerst einen Tag wählen.</p></div>
           </fieldset>
 
           <fieldset class="step" data-step="guest">
-            <legend class="step__t"><span class="step__n">4</span>Für wen?</legend>
+            <legend class="step__t"><span data-i="step.guest">Für wen?</span></legend>
             <div class="counters">
               <div class="counter">
-                <span class="counter__l" id="lbl-guests">Personen</span>
+                <span class="counter__l" id="lbl-guests" data-i="guests">Personen</span>
                 <div class="counter__c" role="group" aria-labelledby="lbl-guests">
-                  <button type="button" data-count="guests" data-d="-1" aria-label="Eine Person weniger">−</button>
+                  <button type="button" data-count="guests" data-d="-1" aria-label="Eine Person weniger" data-ia="aria-label:guests.less">−</button>
                   <output data-out="guests" aria-live="polite">2</output>
-                  <button type="button" data-count="guests" data-d="1" aria-label="Eine Person mehr">+</button>
+                  <button type="button" data-count="guests" data-d="1" aria-label="Eine Person mehr" data-ia="aria-label:guests.more">+</button>
                 </div>
               </div>
               <div class="counter">
-                <span class="counter__l" id="lbl-massage">Massage, 60 Min. <small>+ 90 € pro Person</small></span>
+                <span class="counter__l" id="lbl-massage" data-ih="massage.l">Massage, 60 Min. <small>+ 90 € pro Person</small></span>
                 <div class="counter__c" role="group" aria-labelledby="lbl-massage">
-                  <button type="button" data-count="massage" data-d="-1" aria-label="Eine Massage weniger">−</button>
+                  <button type="button" data-count="massage" data-d="-1" aria-label="Eine Massage weniger" data-ia="aria-label:massage.less">−</button>
                   <output data-out="massage" aria-live="polite">0</output>
-                  <button type="button" data-count="massage" data-d="1" aria-label="Eine Massage mehr">+</button>
+                  <button type="button" data-count="massage" data-d="1" aria-label="Eine Massage mehr" data-ia="aria-label:massage.more">+</button>
                 </div>
               </div>
             </div>
             <div class="fields">
-              <label class="field"><span>Name</span><input name="name" autocomplete="name" required minlength="2" aria-describedby="err-name" /><em id="err-name" class="err"></em></label>
-              <label class="field"><span>E-Mail</span><input name="email" type="email" autocomplete="email" required aria-describedby="err-email" /><em id="err-email" class="err"></em></label>
-              <label class="field"><span>Telefon <small>(optional)</small></span><input name="phone" type="tel" autocomplete="tel" /></label>
-              <label class="field field--wide"><span>Nachricht <small>(optional)</small></span><input name="note" placeholder="z. B. Geburtstag, vegetarisches Menü" /></label>
+              <label class="field"><span data-i="f.name">Name</span><input name="name" autocomplete="name" required minlength="2" aria-describedby="err-name" /><em id="err-name" class="err"></em></label>
+              <label class="field"><span data-i="f.email">E-Mail</span><input name="email" type="email" autocomplete="email" required aria-describedby="err-email" /><em id="err-email" class="err"></em></label>
+              <label class="field"><span data-ih="f.phone">Telefon <small>(optional)</small></span><input name="phone" type="tel" autocomplete="tel" /></label>
+              <label class="field field--wide"><span data-ih="f.note">Nachricht <small>(optional)</small></span><input name="note" placeholder="z. B. Geburtstag, vegetarisches Menü" data-ia="placeholder:f.notePh" /></label>
             </div>
-            <label class="check"><input type="checkbox" name="terms" required aria-describedby="err-terms" /><span>Ich habe die Stornobedingungen gelesen: kostenlos bis 48 Stunden vorher.</span></label>
+            <label class="check"><input type="checkbox" name="terms" required aria-describedby="err-terms" /><span data-i="f.terms">Ich habe die Stornobedingungen gelesen: kostenlos bis 48 Stunden vorher.</span></label>
             <em id="err-terms" class="err"></em>
           </fieldset>
           <p class="form-err" data-form-err role="alert"></p>
         </form>
 
-        <aside class="summary" aria-label="Ihre Auswahl" data-summary>
-          <p class="eyebrow">Ihre Auswahl</p>
+        <aside class="summary" aria-label="Ihre Auswahl" data-ia="aria-label:sum.aria" data-summary>
+          <p class="eyebrow" data-i="sum.aria">Ihre Auswahl</p>
           <dl class="summary__dl">
-            <div><dt>Angebot</dt><dd data-s="offer">–</dd></div>
-            <div><dt>Datum</dt><dd data-s="date">–</dd></div>
-            <div><dt>Uhrzeit</dt><dd data-s="time">–</dd></div>
-            <div><dt>Personen</dt><dd data-s="guests">–</dd></div>
+            <div><dt data-i="sum.offer">Angebot</dt><dd data-s="offer">–</dd></div>
+            <div><dt data-i="sum.date">Datum</dt><dd data-s="date">–</dd></div>
+            <div><dt data-i="sum.time">Uhrzeit</dt><dd data-s="time">–</dd></div>
+            <div><dt data-i="guests">Personen</dt><dd data-s="guests">–</dd></div>
           </dl>
-          <p class="summary__total"><span>Gesamt</span><strong data-s="total">–</strong></p>
+          <p class="summary__total"><span data-i="sum.total">Gesamt</span><strong data-s="total">–</strong></p>
           <button class="btn btn--solid btn--block" type="submit" form="bookform" data-submit disabled>Verbindlich buchen</button>
-          <p class="summary__fine">Bezahlt wird vor Ort, mit Karte oder bar. Kostenlos stornierbar bis 48 Stunden vorher.</p>
+          <p class="summary__fine" data-i="sum.fine">Bezahlt wird vor Ort, mit Karte oder bar. Kostenlos stornierbar bis 48 Stunden vorher.</p>
         </aside>
       </div>
     </div>
   </div>
-
+
 </body>
 </html>

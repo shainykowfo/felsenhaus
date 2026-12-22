@@ -7,23 +7,21 @@
   <meta name="description" content="Demo-Admin für das Felsenhaus: Buchungen, Belegung, Umsatz, Rechnungen und Anfragen aus dem Chat." />
   <meta name="robots" content="noindex" />
   <link rel="icon" href="/felsenhaus/favicon.svg" type="image/svg+xml" />
-  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
-  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=gambarino@400&f[]=switzer@300,400,500,600&display=swap" />
-  <script type="module" crossorigin src="/felsenhaus/assets/admin-CZoVCcNs.js"></script>
-  <link rel="modulepreload" crossorigin href="/felsenhaus/assets/engine-trt-0OLH.js">
-  <link rel="stylesheet" crossorigin href="/felsenhaus/assets/admin-CbNgTckx.css">
+  <script type="module" crossorigin src="/felsenhaus/assets/admin-CskC9cuC.js"></script>
+  <link rel="modulepreload" crossorigin href="/felsenhaus/assets/engine-DgH9VlU8.js">
+  <link rel="stylesheet" crossorigin href="/felsenhaus/assets/admin-D9kbfqIU.css">
 </head>
 <body>
   <aside class="side">
     <a class="side__brand" href="./">Felsenhaus</a>
-    <p class="side__tag">Admin · Demo</p>
+    <p class="side__tag" data-i="a.tag">Admin · Demo</p>
     <nav class="side__nav" aria-label="Admin">
-      <a href="#uebersicht" class="is-on">Übersicht</a>
-      <a href="#woche">Belegung</a>
-      <a href="#buchungen">Buchungen</a>
-      <a href="#anfragen">Anfragen <span class="badge" data-badge></span></a>
+      <a href="#uebersicht" class="is-on" data-i="a.overview">Übersicht</a>
+      <a href="#woche" data-i="a.week">Belegung</a>
+      <a href="#buchungen" data-i="a.bookings">Buchungen</a>
+      <a href="#anfragen"><span data-i="a.inq">Anfragen</span> <span class="badge" data-badge></span></a>
     </nav>
-    <a class="side__site" href="./">← Zur Website</a>
+    <a class="side__site" href="./" data-i="a.site">← Zur Website</a>
   </aside>
 
   <main class="main">
@@ -33,70 +31,71 @@
         <h1 class="top__h" data-hello>Guten Tag.</h1>
       </div>
       <div class="top__actions">
-        <button class="b b--ghost" type="button" data-csv>CSV exportieren</button>
-        <a class="b" href="./#buchen">Neue Buchung</a>
+        <div class="lang" role="group" data-ia="aria-label:lang.label" aria-label="Sprache"><button type="button" data-lang="de" lang="de" aria-label="Deutsch">DE</button><button type="button" data-lang="en" lang="en" aria-label="English">EN</button><button type="button" data-lang="ru" lang="ru" aria-label="Русский">RU</button></div>
+        <button class="b b--ghost" type="button" data-csv data-i="a.csv">CSV exportieren</button>
+        <a class="b" href="./#buchen" data-i="a.new">Neue Buchung</a>
       </div>
     </header>
 
-    <section class="kpis" aria-label="Kennzahlen" data-kpis></section>
+    <section class="kpis" aria-label="Kennzahlen" data-ia="aria-label:a.kpis" data-kpis></section>
 
     <section class="duo">
       <article class="card">
-        <header class="card__h"><h2>Umsatz pro Woche</h2><p class="muted">letzte 8 Wochen, ohne Stornos</p></header>
+        <header class="card__h"><h2 data-i="a.rev">Umsatz pro Woche</h2><p class="muted" data-i="a.revSub">letzte 8 Wochen, ohne Stornos</p></header>
         <div class="chart" data-chart></div>
       </article>
       <article class="card">
-        <header class="card__h"><h2>Heute &amp; morgen</h2><p class="muted" data-agenda-sub></p></header>
-        <ol class="agenda" data-agenda></ol>
+        <header class="card__h"><h2 data-i="a.agenda">Heute &amp; morgen</h2><p class="muted" data-agenda-sub></p></header>
+        <ol class="agenda" data-agenda tabindex="0"></ol>
       </article>
     </section>
 
     <section class="card" id="woche">
       <header class="card__h card__h--row">
-        <div><h2>Belegung</h2><p class="muted" data-week-label></p></div>
+        <div><h2 data-i="a.week">Belegung</h2><p class="muted" data-week-label></p></div>
         <div class="seg">
-          <button type="button" class="b b--ghost b--sm" data-week="-1" aria-label="Vorherige Woche">←</button>
-          <button type="button" class="b b--ghost b--sm" data-week="0">Diese Woche</button>
-          <button type="button" class="b b--ghost b--sm" data-week="1" aria-label="Nächste Woche">→</button>
+          <button type="button" class="b b--ghost b--sm" data-week="-1" aria-label="Vorherige Woche" data-ia="aria-label:a.wPrev">←</button>
+          <button type="button" class="b b--ghost b--sm" data-week="0" data-i="a.wThis">Diese Woche</button>
+          <button type="button" class="b b--ghost b--sm" data-week="1" aria-label="Nächste Woche" data-ia="aria-label:a.wNext">→</button>
         </div>
       </header>
       <div class="week" data-weekgrid></div>
-      <p class="legend"><span class="sw sw--spa"></span>Private Spa <span class="sw sw--dinner"></span>Spa &amp; Dinner <span class="sw sw--night"></span>Über Nacht <span class="sw sw--chat"></span>per Chat gebucht</p>
+      <p class="legend"><span class="sw sw--spa"></span><span data-i="offer.spa">Private Spa</span> <span class="sw sw--dinner"></span><span data-i="offer.dinner">Spa &amp; Dinner</span> <span class="sw sw--night"></span><span data-i="offer.night">Über Nacht</span> <span class="sw sw--chat"></span><span data-i="a.viaChat">per Chat gebucht</span></p>
     </section>
 
     <section class="card" id="buchungen">
       <header class="card__h card__h--row">
-        <div><h2>Buchungen</h2><p class="muted" data-count></p></div>
+        <div><h2 data-i="a.bookings">Buchungen</h2><p class="muted" data-count></p></div>
         <div class="filters">
-          <label class="sr" for="q">Suchen</label>
-          <input id="q" type="search" placeholder="Name, Code, E-Mail" data-q />
-          <label class="sr" for="fs">Status</label>
-          <select id="fs" data-fs><option value="">Alle Status</option><option>bestätigt</option><option>erledigt</option><option>storniert</option></select>
-          <label class="sr" for="fc">Kanal</label>
-          <select id="fc" data-fc><option value="">Alle Kanäle</option><option value="web">Website</option><option value="chat">Chat</option><option value="telefon">Telefon</option></select>
-          <label class="sr" for="fw">Zeitraum</label>
-          <select id="fw" data-fw><option value="next">Kommende</option><option value="past">Vergangene</option><option value="all">Alle</option></select>
+          <label class="sr" for="q" data-i="a.search">Suchen</label>
+          <input id="q" type="search" placeholder="Name, Code, E-Mail" data-ia="placeholder:a.searchPh" data-q />
+          <label class="sr" for="fs" data-i="a.status">Status</label>
+          <select id="fs" data-fs><option value="" data-i="a.allStatus">Alle Status</option><option value="bestätigt" data-i="st.bestätigt">bestätigt</option><option value="erledigt" data-i="st.erledigt">erledigt</option><option value="storniert" data-i="st.storniert">storniert</option></select>
+          <label class="sr" for="fc" data-i="a.channel">Kanal</label>
+          <select id="fc" data-fc><option value="" data-i="a.allChannels">Alle Kanäle</option><option value="web" data-i="src.web">Website</option><option value="chat" data-i="src.chat">Chat</option><option value="telefon" data-i="src.telefon">Telefon</option></select>
+          <label class="sr" for="fw" data-i="a.range">Zeitraum</label>
+          <select id="fw" data-fw><option value="next" data-i="a.next">Kommende</option><option value="past" data-i="a.past">Vergangene</option><option value="all" data-i="a.all">Alle</option></select>
         </div>
       </header>
       <div class="tablewrap">
         <table class="tbl">
-          <thead><tr><th>Code</th><th>Datum</th><th>Zeit</th><th>Angebot</th><th>Gast</th><th>Pers.</th><th>Kanal</th><th class="num">Betrag</th><th>Status</th><th><span class="sr">Aktion</span></th></tr></thead>
+          <thead><tr><th data-i="a.code">Code</th><th data-i="a.date">Datum</th><th data-i="a.time">Zeit</th><th data-i="sum.offer">Angebot</th><th data-i="a.guest">Gast</th><th data-i="a.pers">Pers.</th><th data-i="a.channel">Kanal</th><th class="num" data-i="a.amount">Betrag</th><th data-i="a.status">Status</th><th><span class="sr" data-i="a.action">Aktion</span></th></tr></thead>
           <tbody data-rows></tbody>
         </table>
       </div>
     </section>
 
     <section class="card" id="anfragen">
-      <header class="card__h"><h2>Anfragen aus dem Chat</h2><p class="muted">Fragen, die der Concierge an das Team übergeben hat</p></header>
+      <header class="card__h"><h2 data-i="a.inqH">Anfragen aus dem Chat</h2><p class="muted" data-i="a.inqSub">Fragen, die der Concierge an das Team übergeben hat</p></header>
       <ul class="inq" data-inq></ul>
     </section>
 
-    <p class="foot">Demo-Daten, keine echten Gäste. Neue Buchungen von der Website und aus dem Chat erscheinen hier sofort – gespeichert nur in diesem Browser.</p>
+    <p class="foot" data-i="a.foot">Demo-Daten, keine echten Gäste. Neue Buchungen von der Website und aus dem Chat erscheinen hier sofort – gespeichert nur in diesem Browser.</p>
   </main>
 
-  <dialog class="inv" data-inv aria-label="Rechnung">
+  <dialog class="inv" data-inv aria-label="Rechnung" data-ia="aria-label:a.invoice">
     <div class="inv__paper" data-inv-body></div>
-    <div class="inv__bar"><button class="b b--ghost" type="button" data-inv-close>Schließen</button><button class="b" type="button" data-inv-print>Drucken / als PDF</button></div>
+    <div class="inv__bar"><button class="b b--ghost" type="button" data-inv-close data-i="a.close">Schließen</button><button class="b" type="button" data-inv-print data-i="a.print">Drucken / als PDF</button></div>
   </dialog>
 
 </body>
